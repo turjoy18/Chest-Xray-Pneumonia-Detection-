@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (exclude large dataset files)
+data/chest_xray/**/*.jpeg
+data/chest_xray/**/*.jpg
+data/chest_xray/**/*.png
+!data/chest_xray/.gitkeep
+
+# Results (optional - you might want to keep some)
+results/*.pth
+results/*.pt
+
+# Logs
+*.log
+
+# Colab
+.drive/
